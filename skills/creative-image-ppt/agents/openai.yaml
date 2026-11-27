@@ -1,0 +1,4 @@
+interface:
+  display_name: "创意图片型PPT"
+  short_description: "输入主题、想法或旧PPT，自主策划内容、筛选视觉方向、自检修订并交付统一且有变化的图片型PPT"
+  default_prompt: "使用 $creative-image-ppt，根据我提供的主题、想法或旧PPT，自主整理内容、选择设计、完成交付前自检并直接交付主案；仅在我明确要求分阶段审核或缺少关键事实时提问。"

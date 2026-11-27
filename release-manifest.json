@@ -1,0 +1,104 @@
+{
+  "version": "v0.1.0",
+  "cases": 18,
+  "pages": 79,
+  "presentations": 18,
+  "skill": "creative-image-ppt",
+  "assets": [
+    {
+      "name": "christmas-paper.zip",
+      "bytes": 21171027,
+      "sha256": "5c9c3e705e301e46d16610b3d418b6bbdd9c93cfa8fe6e2ecfea837e3c1ab374"
+    },
+    {
+      "name": "cover-studies.zip",
+      "bytes": 20945326,
+      "sha256": "cffba3a83974fb9a707eb1cb09c294f25cce215f478450f898e9ad2fc6abbced"
+    },
+    {
+      "name": "creative-image-ppt-skill.zip",
+      "bytes": 18758,
+      "sha256": "45d56005bb6819f4d278a326e3226f21d5498d0b8c6f8f57a12623436ddea387"
+    },
+    {
+      "name": "dali-collage.zip",
+      "bytes": 14828650,
+      "sha256": "f8f4386720de0c80cc5e0fc57c6239ace1631ba76c1bfc0122ac29658b3d6213"
+    },
+    {
+      "name": "dali-textile.zip",
+      "bytes": 14935860,
+      "sha256": "f88a08cfda59e9191887e899ab5dcaf8f6a3148e32044b6af831bee7215a0314"
+    },
+    {
+      "name": "dali-type.zip",
+      "bytes": 11678259,
+      "sha256": "aae53c4134c38efa1dbbc30addf779e9345f9fb16c615272a348ab8f39521777"
+    },
+    {
+      "name": "election-news.zip",
+      "bytes": 21734792,
+      "sha256": "51e784a34993d7ffc4d595b3f4403a157551d6e08bf0000fa7b767de9978c740"
+    },
+    {
+      "name": "election-paper.zip",
+      "bytes": 19274722,
+      "sha256": "22886af4c91f5db63b490da0146e4fdf70bb32693721963751468efbd44aef16"
+    },
+    {
+      "name": "election-voices.zip",
+      "bytes": 21672215,
+      "sha256": "3454a6230af0f7e9b80a6f082c16a7030fa9a7e8334b179a1edf083f97b54038"
+    },
+    {
+      "name": "hackathon-concept.zip",
+      "bytes": 72818360,
+      "sha256": "8a6a9de08e6fddab5d73d50028ab48674b4c3609b61b5a34908271a4a3de5af6"
+    },
+    {
+      "name": "hackathon-editorial.zip",
+      "bytes": 71453831,
+      "sha256": "f9db6f49ed6b65c1034cdaa68db37692f0a1ef178c7f39cbe7658cd4c252d5f6"
+    },
+    {
+      "name": "hackathon-graphic.zip",
+      "bytes": 67686977,
+      "sha256": "91fc43224fd30aef30d8524a5b1e2cfc9f6ba30b45b87a709d379d36905ff7b3"
+    },
+    {
+      "name": "night-music.zip",
+      "bytes": 12047605,
+      "sha256": "932905cf4e549e06f09c7d8a4c7c69904c914d2e343f9c0e4d803d9f6aa66121"
+    },
+    {
+      "name": "recorder-cinema.zip",
+      "bytes": 14457591,
+      "sha256": "7789ac28dbf652a69e22ddad85ba3d9ebde3c7a25cfb3f069268893b8e26acb5"
+    },
+    {
+      "name": "recorder-editorial.zip",
+      "bytes": 13228483,
+      "sha256": "0c813775a7d729ab057dad1c660e7524efd0635f5a3b3812209255246986575b"
+    },
+    {
+      "name": "recorder-macro.zip",
+      "bytes": 13327113,
+      "sha256": "257e48f60867121546b0408f80a7eefe08db1939351781b5c5db3dfc721883ff"
+    },
+    {
+      "name": "women-city.zip",
+      "bytes": 13693793,
+      "sha256": "77ab92df9fe8e894e9957baf30a0a6cc3db2496248e6761c18f3a080221c1c75"
+    },
+    {
+      "name": "women-coast.zip",
+      "bytes": 13296499,
+      "sha256": "097c2101c1dfa8c616cb123bd6dd2dfe15b5354498ef62af6df44a721cc295b9"
+    },
+    {
+      "name": "women-editorial.zip",
+      "bytes": 14592349,
+      "sha256": "2e264758545594a1719f30e581c0ff6d4bcbcbfc121a71160e3c995dabf14a66"
+    }
+  ]
+}

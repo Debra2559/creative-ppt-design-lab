@@ -1,0 +1,38 @@
+{
+  "id": "women-editorial",
+  "title": "女性纪录-纪录杂志",
+  "status": "本轮交付并按反馈修订",
+  "feedback_summary": "用户本轮明确要求将这些案例上传",
+  "page_count": 3,
+  "archive": "women-editorial.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/women-editorial.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5ddb25962c68dfeb36219b9a26c496e306e366b88d61a23a8b04c84c82328b1b",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "50580f36122d0d8703a7c34c210e6f6585c500b24fcd0b842f1df644eadfb2b3",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "050d82525424c9615fac6ea6e1864c4a50403498c13ee208bcbf96890c09b6aa",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息",
+  "presentation": "women-editorial.pptx"
+}

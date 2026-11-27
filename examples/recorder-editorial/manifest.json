@@ -1,0 +1,38 @@
+{
+  "id": "recorder-editorial",
+  "title": "录音设备-黑白编辑",
+  "status": "方向认可后的延展",
+  "feedback_summary": "认可三版摄影与构图，要求字体精修并延展第2、3页",
+  "page_count": 3,
+  "archive": "recorder-editorial.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/recorder-editorial.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3d0bde81b470e1af961dffff140159568ce01c2daae141adaa1fde6d1359d601",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "8f8aaf2873258a06a9b3caf03186242b2c1212fa8a60d2abfb7f175909aab130",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "57e15bc601d7d0a08351c805e585489fa85c0396439c23cc735a0868ed702496",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "sanitization": "产品名称泛化为录音设备；图像元数据清理；演示重新组装",
+  "presentation": "recorder-editorial.pptx"
+}

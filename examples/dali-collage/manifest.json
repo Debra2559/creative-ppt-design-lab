@@ -1,0 +1,30 @@
+{
+  "id": "dali-collage",
+  "title": "文旅活动-生活爆贴",
+  "status": "方向认可后的延展",
+  "feedback_summary": "认可A、C封面，随后认可B调整版；沿用认可封面延展正文",
+  "page_count": 2,
+  "archive": "dali-collage.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/dali-collage.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "129269c4899974f5dfaa86d786824cff94cdc35e1a4e7f0d5517ff30abd823d6",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "53f410fd91b6e028d86da46e6cd7fd6a65deccce0902d169cf1ad170ec117e52",
+      "preview": "preview/page-02.webp"
+    }
+  ],
+  "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息",
+  "presentation": "dali-collage.pptx"
+}

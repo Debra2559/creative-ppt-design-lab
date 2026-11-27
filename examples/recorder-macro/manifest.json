@@ -1,0 +1,38 @@
+{
+  "id": "recorder-macro",
+  "title": "录音设备-冷白微距",
+  "status": "方向认可后的延展",
+  "feedback_summary": "认可三版摄影与构图，要求字体精修并延展第2、3页",
+  "page_count": 3,
+  "archive": "recorder-macro.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/recorder-macro.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b19bbd5de607436b00e9da15a51f92fe2b7a324ff9bb1bf9705d00b85576e42b",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "cfae1138059f6c79a3c05b6c955cbeeb1b7338611f7ef70f682b4b439353ca1f",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ae13e0ff17b6fadee50a02cc5a828d15d30dd7cbc82b3e52020a873002c025ce",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "sanitization": "产品名称泛化为录音设备；图像元数据清理；演示重新组装",
+  "presentation": "recorder-macro.pptx"
+}

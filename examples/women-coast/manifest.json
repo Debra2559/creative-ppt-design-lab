@@ -1,0 +1,38 @@
+{
+  "id": "women-coast",
+  "title": "女性纪录-海岸跨栏",
+  "status": "本轮交付并按反馈修订",
+  "feedback_summary": "用户本轮明确要求将这些案例上传",
+  "page_count": 3,
+  "archive": "women-coast.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/women-coast.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "b6978f1ddb4984a21c13187d7fa8151e6bd68c5d4cea09332500199d60ea02c5",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ca04c18ade7d4352ede8dd3c8831d27f993f2efb716d1ff763c19138bcffea9f",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "728022baeb016ae61e9650fc545adf636b3d6ea71674bbf9ee70738714524c1d",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息",
+  "presentation": "women-coast.pptx"
+}

@@ -1,0 +1,872 @@
+{
+  "cases": 18,
+  "pages": 79,
+  "items": [
+    {
+      "id": "night-music",
+      "title": "城市夜游音乐",
+      "status": "本轮交付并按反馈修订",
+      "feedback_summary": "用户本轮明确要求将这些案例上传",
+      "page_count": 3,
+      "archive": "night-music.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/night-music.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "963c341e234bc4259e8cf4e2cd76910aa98d5f58293e17bbf4e36f7235f12c8c",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "4f12f492b3202221b82bd046512a5f995d70ef198dc92dbd673c2c72f438461d",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "dbacabd3d119e17d03fda11e0c1061603eb79d6cb3df2c2e6317baff26181514",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "women-coast",
+      "title": "女性纪录-海岸跨栏",
+      "status": "本轮交付并按反馈修订",
+      "feedback_summary": "用户本轮明确要求将这些案例上传",
+      "page_count": 3,
+      "archive": "women-coast.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/women-coast.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "b6978f1ddb4984a21c13187d7fa8151e6bd68c5d4cea09332500199d60ea02c5",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "ca04c18ade7d4352ede8dd3c8831d27f993f2efb716d1ff763c19138bcffea9f",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "728022baeb016ae61e9650fc545adf636b3d6ea71674bbf9ee70738714524c1d",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "women-city",
+      "title": "女性纪录-城市双联",
+      "status": "本轮交付并按反馈修订",
+      "feedback_summary": "用户本轮明确要求将这些案例上传",
+      "page_count": 3,
+      "archive": "women-city.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/women-city.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "273e7d73324347a7f152161752f360bb9294c4b0f42c7d9ace668d98cf4d8027",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "30d04276da40fe72d25a4a17ab86e1cb84a84383a3c20fbc2a380ac68ed9e365",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "6e2f34b1da26564a365ac052d39eaf682b22941faff85572dadc909487dd7862",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "women-editorial",
+      "title": "女性纪录-纪录杂志",
+      "status": "本轮交付并按反馈修订",
+      "feedback_summary": "用户本轮明确要求将这些案例上传",
+      "page_count": 3,
+      "archive": "women-editorial.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/women-editorial.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "5ddb25962c68dfeb36219b9a26c496e306e366b88d61a23a8b04c84c82328b1b",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "50580f36122d0d8703a7c34c210e6f6585c500b24fcd0b842f1df644eadfb2b3",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "050d82525424c9615fac6ea6e1864c4a50403498c13ee208bcbf96890c09b6aa",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "christmas-paper",
+      "title": "圣诞活动-纸艺剧场",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可首个圣诞方向；修订用途后要求各风格继续两页内容",
+      "page_count": 3,
+      "archive": "christmas-paper.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/christmas-paper.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "16820ad0d741fd02649eff6b6bca29a327182697bc254a8f36ded5a644eebfa6",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "b94a19417d30f17f1e3d91c88f681b110aaa48fa18ac4700f2bcdd973a34a324",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "e2244a04a6de528812f7408701d7fd80b51736642446585602cd0b98967d823f",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "election-paper",
+      "title": "班委竞选-折票成台",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可首个圣诞方向；修订用途后要求各风格继续两页内容",
+      "page_count": 3,
+      "archive": "election-paper.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/election-paper.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "9f0cfe0a21c06d3a6e2c4214e53ae46381a379dd120202a2b9e0b246ae1b57a3",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "db605ca27d78a7197317214bc3fdffa831787e56fab78caba848252436a55e26",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "4e0941bba9279a77a5dd89ed53434d9ab0f29ac7d55b190f9563f1f905f4eccd",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "election-news",
+      "title": "班委竞选-实事公报",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可首个圣诞方向；修订用途后要求各风格继续两页内容",
+      "page_count": 3,
+      "archive": "election-news.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/election-news.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "eaefa685debcc183cc5d69edd20ad6e5e6f62f818bf5a440cc90d1fd3628b9fe",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "bef6fa14df381a3655ec41cd28d3329f28441985872e396edfba6e361c5ffbb6",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "7325c4f5d14c0b7fa5303ff87ecd39c0d2d7c0df2d245eef067c023495ff6fcf",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "election-voices",
+      "title": "班委竞选-声音成形",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可首个圣诞方向；修订用途后要求各风格继续两页内容",
+      "page_count": 3,
+      "archive": "election-voices.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/election-voices.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "945e5d1bbf21f695fb3f2c69c438413eec035091c817248a90e249830454e3c3",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "21198033bf260232cf15b149d2a411e668b71c8bc3ab53f219413ecb3f8e196a",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "b464be35358d930f3ada991912a2a18309d5424dfdc55311b184364797cf8466",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "recorder-cinema",
+      "title": "录音设备-电影摄影",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可三版摄影与构图，要求字体精修并延展第2、3页",
+      "page_count": 3,
+      "archive": "recorder-cinema.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/recorder-cinema.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "e2879b9bdbdfcfa4e9b389962d2044113f06882448ccf5c59bfff146e01437fb",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "7c8baeb7341be509996ce6c93eacef04d0fbc1df5297aa71ad2bd10c82cea604",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "7312fb4776c0ed2455c197fde789455c7e0276ac0433ab705fae8f29db249a1c",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "产品名称泛化为录音设备；图像元数据清理；演示重新组装"
+    },
+    {
+      "id": "recorder-macro",
+      "title": "录音设备-冷白微距",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可三版摄影与构图，要求字体精修并延展第2、3页",
+      "page_count": 3,
+      "archive": "recorder-macro.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/recorder-macro.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "b19bbd5de607436b00e9da15a51f92fe2b7a324ff9bb1bf9705d00b85576e42b",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "cfae1138059f6c79a3c05b6c955cbeeb1b7338611f7ef70f682b4b439353ca1f",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "ae13e0ff17b6fadee50a02cc5a828d15d30dd7cbc82b3e52020a873002c025ce",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "产品名称泛化为录音设备；图像元数据清理；演示重新组装"
+    },
+    {
+      "id": "recorder-editorial",
+      "title": "录音设备-黑白编辑",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可三版摄影与构图，要求字体精修并延展第2、3页",
+      "page_count": 3,
+      "archive": "recorder-editorial.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/recorder-editorial.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "3d0bde81b470e1af961dffff140159568ce01c2daae141adaa1fde6d1359d601",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "8f8aaf2873258a06a9b3caf03186242b2c1212fa8a60d2abfb7f175909aab130",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "57e15bc601d7d0a08351c805e585489fa85c0396439c23cc735a0868ed702496",
+          "preview": "preview/page-03.webp"
+        }
+      ],
+      "sanitization": "产品名称泛化为录音设备；图像元数据清理；演示重新组装"
+    },
+    {
+      "id": "dali-type",
+      "title": "文旅活动-大字切景",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可A、C封面，随后认可B调整版；沿用认可封面延展正文",
+      "page_count": 2,
+      "archive": "dali-type.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/dali-type.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "10ee74053042a3a441f755add93ab03c441810b7ed033c8f7a19e27dcd769443",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "0d437c81ba0e746b628c9c8af63900c609e0012c5d9fa04a9e8b05849bc6a64b",
+          "preview": "preview/page-02.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "dali-textile",
+      "title": "文旅活动-层叠扎染",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可A、C封面，随后认可B调整版；沿用认可封面延展正文",
+      "page_count": 2,
+      "archive": "dali-textile.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/dali-textile.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "16fe7b2079d7efc91fd5aecfedcb1a12a0ba98fb3aa13e1c25ff8b6b973c372e",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "722db987e5f9a0c4a708545c5b2768d2524be2eab36e131614b39b784d061a80",
+          "preview": "preview/page-02.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "dali-collage",
+      "title": "文旅活动-生活爆贴",
+      "status": "方向认可后的延展",
+      "feedback_summary": "认可A、C封面，随后认可B调整版；沿用认可封面延展正文",
+      "page_count": 2,
+      "archive": "dali-collage.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/dali-collage.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "129269c4899974f5dfaa86d786824cff94cdc35e1a4e7f0d5517ff30abd823d6",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "53f410fd91b6e028d86da46e6cd7fd6a65deccce0902d169cf1ad170ec117e52",
+          "preview": "preview/page-02.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    },
+    {
+      "id": "hackathon-graphic",
+      "title": "共创活动-图形实验",
+      "status": "方向认可；部分页面有后续改进意见",
+      "feedback_summary": "三种风格均获正反馈；A需减少色彩噪声，C需降低AI感，保留为方向案例而非最终定稿",
+      "page_count": 12,
+      "archive": "hackathon-graphic.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/hackathon-graphic.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "1bd080c5c15ee8cdcaed2aceb971b92165272a42e5a05bdd96078c9c5ffb1060",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "3e9f414a647e24aa0a45b5812b42751ad1607b228248a08dfa7c777c6e44c5bb",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "93e3169a05f428d2255d65acbcdfbec1cc7233aa636eb9862221155e717d5e9e",
+          "preview": "preview/page-03.webp"
+        },
+        {
+          "page": 4,
+          "file": "images/page-04.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "6ed5736e7ecb12c426c812743d7e26e0263e3555f1096cbd961e620418225a1b",
+          "preview": "preview/page-04.webp"
+        },
+        {
+          "page": 5,
+          "file": "images/page-05.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "f33fdc39906aa668e489f3428f8beb410eb177205212310605205cb8437bb433",
+          "preview": "preview/page-05.webp"
+        },
+        {
+          "page": 6,
+          "file": "images/page-06.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "969e26a208d8497765a79175efc1a04899e33fa8fd23191546e116e02c13b50e",
+          "preview": "preview/page-06.webp"
+        },
+        {
+          "page": 7,
+          "file": "images/page-07.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "c41aabedbf479fbef87085740e3c6d1d38349402999be314cbebb84853d6de08",
+          "preview": "preview/page-07.webp"
+        },
+        {
+          "page": 8,
+          "file": "images/page-08.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "694c31679e4b797ac902b8cdb8dec4ad65f1e0d44cddf174706451dd8d5b223b",
+          "preview": "preview/page-08.webp"
+        },
+        {
+          "page": 9,
+          "file": "images/page-09.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "59187c8ce4ef770e2e33511c351d017c5dd613a082cc5a19af2e325be35ab344",
+          "preview": "preview/page-09.webp"
+        },
+        {
+          "page": 10,
+          "file": "images/page-10.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "7c1a5abc582bfd46017a72bf1abdf6598ba36fd932ab9e9eeceb4e36b6abec8b",
+          "preview": "preview/page-10.webp"
+        },
+        {
+          "page": 11,
+          "file": "images/page-11.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "ff9510c779bd9ba24124e930d7210ce5b88d83e14b830a56aedca88284297dd6",
+          "preview": "preview/page-11.webp"
+        },
+        {
+          "page": 12,
+          "file": "images/page-12.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "371b487675b4c51ed4750f0a3f692d2c938f0197f1e303c226bcca30440c31be",
+          "preview": "preview/page-12.webp"
+        }
+      ],
+      "sanitization": "活动标识、年月、城市已泛化；场景字段改为滨水空间"
+    },
+    {
+      "id": "hackathon-editorial",
+      "title": "共创活动-编辑叙事",
+      "status": "方向认可；部分页面有后续改进意见",
+      "feedback_summary": "三种风格均获正反馈；A需减少色彩噪声，C需降低AI感，保留为方向案例而非最终定稿",
+      "page_count": 12,
+      "archive": "hackathon-editorial.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/hackathon-editorial.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "bc949159d0d11921a6206ba2050382ec89d513ae5cd5e1fefc29a2cfe5ad5851",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "9ab2069c29c0b0f8b1d2bab8dd59e1c9ba013189db005c939aa3c415def69894",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "3b113e535eba6e4aa8ca26c36187190d3fd1c75e434948eaaaade7fbb8145c6b",
+          "preview": "preview/page-03.webp"
+        },
+        {
+          "page": 4,
+          "file": "images/page-04.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "aa614daf03edd98f2b034e080da7199adaa75c384b90d24027046efaaf2b525a",
+          "preview": "preview/page-04.webp"
+        },
+        {
+          "page": 5,
+          "file": "images/page-05.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "3a1519a9c044ed7137e01ea05a5cc8b657b5a11902fd40cc057a39d03ec98129",
+          "preview": "preview/page-05.webp"
+        },
+        {
+          "page": 6,
+          "file": "images/page-06.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "c6ccaa2369633fb3c44dfb0634a68d5e71b9aa8d8f69d13a458e682e32811958",
+          "preview": "preview/page-06.webp"
+        },
+        {
+          "page": 7,
+          "file": "images/page-07.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "bf6beaf4646557749b35bc112814d11d3685f41deaea9b9bb32c07d7a4e2dc2a",
+          "preview": "preview/page-07.webp"
+        },
+        {
+          "page": 8,
+          "file": "images/page-08.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "c45256e211967ab84f228ad4c76b78bae0ff1465dbcbba1f237ac076f973a69d",
+          "preview": "preview/page-08.webp"
+        },
+        {
+          "page": 9,
+          "file": "images/page-09.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "3f823120694e2d4d3ac678d3f54591cba3c29ba278b81811f6215c1268fa0995",
+          "preview": "preview/page-09.webp"
+        },
+        {
+          "page": 10,
+          "file": "images/page-10.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "7db164bf749a7c80518bdd0b978b381b7da1bf13a76cd8c702807e340bd53561",
+          "preview": "preview/page-10.webp"
+        },
+        {
+          "page": 11,
+          "file": "images/page-11.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "762c57995cb4d5343cccf9f029293b0f8aee1e3695b06920b8845af1254b4691",
+          "preview": "preview/page-11.webp"
+        },
+        {
+          "page": 12,
+          "file": "images/page-12.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "a830957dd6616749d41bb0bd6bc93de8c0bf2edd02d2d1792d7cf047b0797945",
+          "preview": "preview/page-12.webp"
+        }
+      ],
+      "sanitization": "活动标识、年月、城市已泛化；场景字段改为滨水空间"
+    },
+    {
+      "id": "hackathon-concept",
+      "title": "共创活动-概念摄影",
+      "status": "方向认可；部分页面有后续改进意见",
+      "feedback_summary": "三种风格均获正反馈；A需减少色彩噪声，C需降低AI感，保留为方向案例而非最终定稿",
+      "page_count": 12,
+      "archive": "hackathon-concept.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/hackathon-concept.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "7d6dd9ad0578be947021b13a537cfe85cd4c00b93e4605845e4c5837a0ae6c0a",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "97da97cf0f8a01af0382f035ae791960019a5833c229d6307ad885d06181e21f",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "4c0f8caea3b43ebdf908e3a6565831386fc85c6f9c723f040a6c3a231929040d",
+          "preview": "preview/page-03.webp"
+        },
+        {
+          "page": 4,
+          "file": "images/page-04.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "29fb5d1b816514c4bb00c86178df71e5f13656b019ec2cffa025ab896f3dec64",
+          "preview": "preview/page-04.webp"
+        },
+        {
+          "page": 5,
+          "file": "images/page-05.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "754027038fa69ac6ff41aa950070b09a04da707ddc3c505cf09f4070852af376",
+          "preview": "preview/page-05.webp"
+        },
+        {
+          "page": 6,
+          "file": "images/page-06.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "c4e07d80d3754d923ce706b825bd9e981368d0929e29e39bcf374587b360c6d8",
+          "preview": "preview/page-06.webp"
+        },
+        {
+          "page": 7,
+          "file": "images/page-07.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "1c17b8ae4ebc94c3536e80f8d5b46418ace1f3d689fe7131dc6642f69bfa1387",
+          "preview": "preview/page-07.webp"
+        },
+        {
+          "page": 8,
+          "file": "images/page-08.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "2e67fb5ebae4e0a5bfeefcc17c48b7c9019fcf60fb59a5c433f5ee7b61ab8c14",
+          "preview": "preview/page-08.webp"
+        },
+        {
+          "page": 9,
+          "file": "images/page-09.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "3762df57c96e45a6085dac99f28de320b405f9a5cbd5c941e58295196a637305",
+          "preview": "preview/page-09.webp"
+        },
+        {
+          "page": 10,
+          "file": "images/page-10.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "4f5988a1c72b47e9fe4251eda36c22bafbf2b2cdd11b4cb97bc91b37dfa4bb0a",
+          "preview": "preview/page-10.webp"
+        },
+        {
+          "page": 11,
+          "file": "images/page-11.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "8f3478ba1008d807a7c13acb33b593d78b012cf681ebf0b006dc2329d1da99db",
+          "preview": "preview/page-11.webp"
+        },
+        {
+          "page": 12,
+          "file": "images/page-12.png",
+          "width": 1920,
+          "height": 1080,
+          "sha256": "9a33a7952a5b3cbd871c13f5ed9af09aa67fcbdb2ac07476bd4a2bbcc38ebe45",
+          "preview": "preview/page-12.webp"
+        }
+      ],
+      "sanitization": "活动标识、年月、城市已泛化；场景字段改为滨水空间"
+    },
+    {
+      "id": "cover-studies",
+      "title": "本轮原创风格封面研究",
+      "status": "本轮原创样张，未标为最终审美确认",
+      "feedback_summary": "用户要求本轮这些案例上传并尽量覆盖所有风格",
+      "page_count": 4,
+      "archive": "cover-studies.zip",
+      "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/cover-studies.zip",
+      "format": "整页图片型PPT；概念设计案例",
+      "pages": [
+        {
+          "page": 1,
+          "file": "images/page-01.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "963433f029bcd49e15e67b7d01ed7cd3a330cc4379ca6b57321eb5030fa23b50",
+          "preview": "preview/page-01.webp"
+        },
+        {
+          "page": 2,
+          "file": "images/page-02.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "486625efddd271e678f600bba89f1813c7d2f57f37ba61923eea4709aaf57572",
+          "preview": "preview/page-02.webp"
+        },
+        {
+          "page": 3,
+          "file": "images/page-03.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "4f9b1ea5988507a50ab7ea0b3e0c938a0cacd64dc5e4392eb1108c637fee8d01",
+          "preview": "preview/page-03.webp"
+        },
+        {
+          "page": 4,
+          "file": "images/page-04.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "e2ff71038fc2e7e3d0889a7fadc18751f07ec7ab1fee8e2f95b8ae0988570a62",
+          "preview": "preview/page-04.webp"
+        }
+      ],
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+    }
+  ]
+}

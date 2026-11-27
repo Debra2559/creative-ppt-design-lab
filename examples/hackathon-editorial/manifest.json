@@ -1,0 +1,110 @@
+{
+  "id": "hackathon-editorial",
+  "title": "共创活动-编辑叙事",
+  "status": "方向认可；部分页面有后续改进意见",
+  "feedback_summary": "三种风格均获正反馈；A需减少色彩噪声，C需降低AI感，保留为方向案例而非最终定稿",
+  "page_count": 12,
+  "archive": "hackathon-editorial.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/hackathon-editorial.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "bc949159d0d11921a6206ba2050382ec89d513ae5cd5e1fefc29a2cfe5ad5851",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9ab2069c29c0b0f8b1d2bab8dd59e1c9ba013189db005c939aa3c415def69894",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3b113e535eba6e4aa8ca26c36187190d3fd1c75e434948eaaaade7fbb8145c6b",
+      "preview": "preview/page-03.webp"
+    },
+    {
+      "page": 4,
+      "file": "images/page-04.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "aa614daf03edd98f2b034e080da7199adaa75c384b90d24027046efaaf2b525a",
+      "preview": "preview/page-04.webp"
+    },
+    {
+      "page": 5,
+      "file": "images/page-05.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3a1519a9c044ed7137e01ea05a5cc8b657b5a11902fd40cc057a39d03ec98129",
+      "preview": "preview/page-05.webp"
+    },
+    {
+      "page": 6,
+      "file": "images/page-06.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c6ccaa2369633fb3c44dfb0634a68d5e71b9aa8d8f69d13a458e682e32811958",
+      "preview": "preview/page-06.webp"
+    },
+    {
+      "page": 7,
+      "file": "images/page-07.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "bf6beaf4646557749b35bc112814d11d3685f41deaea9b9bb32c07d7a4e2dc2a",
+      "preview": "preview/page-07.webp"
+    },
+    {
+      "page": 8,
+      "file": "images/page-08.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c45256e211967ab84f228ad4c76b78bae0ff1465dbcbba1f237ac076f973a69d",
+      "preview": "preview/page-08.webp"
+    },
+    {
+      "page": 9,
+      "file": "images/page-09.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3f823120694e2d4d3ac678d3f54591cba3c29ba278b81811f6215c1268fa0995",
+      "preview": "preview/page-09.webp"
+    },
+    {
+      "page": 10,
+      "file": "images/page-10.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "7db164bf749a7c80518bdd0b978b381b7da1bf13a76cd8c702807e340bd53561",
+      "preview": "preview/page-10.webp"
+    },
+    {
+      "page": 11,
+      "file": "images/page-11.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "762c57995cb4d5343cccf9f029293b0f8aee1e3695b06920b8845af1254b4691",
+      "preview": "preview/page-11.webp"
+    },
+    {
+      "page": 12,
+      "file": "images/page-12.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "a830957dd6616749d41bb0bd6bc93de8c0bf2edd02d2d1792d7cf047b0797945",
+      "preview": "preview/page-12.webp"
+    }
+  ],
+  "sanitization": "活动标识、年月、城市已泛化；场景字段改为滨水空间",
+  "presentation": "hackathon-editorial.pptx"
+}

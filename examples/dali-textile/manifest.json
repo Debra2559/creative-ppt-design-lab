@@ -1,0 +1,30 @@
+{
+  "id": "dali-textile",
+  "title": "文旅活动-层叠扎染",
+  "status": "方向认可后的延展",
+  "feedback_summary": "认可A、C封面，随后认可B调整版；沿用认可封面延展正文",
+  "page_count": 2,
+  "archive": "dali-textile.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/dali-textile.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "16fe7b2079d7efc91fd5aecfedcb1a12a0ba98fb3aa13e1c25ff8b6b973c372e",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "722db987e5f9a0c4a708545c5b2768d2524be2eab36e131614b39b784d061a80",
+      "preview": "preview/page-02.webp"
+    }
+  ],
+  "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息",
+  "presentation": "dali-textile.pptx"
+}

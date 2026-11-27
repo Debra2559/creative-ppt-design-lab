@@ -1,0 +1,38 @@
+{
+  "id": "election-paper",
+  "title": "班委竞选-折票成台",
+  "status": "方向认可后的延展",
+  "feedback_summary": "认可首个圣诞方向；修订用途后要求各风格继续两页内容",
+  "page_count": 3,
+  "archive": "election-paper.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/election-paper.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9f0cfe0a21c06d3a6e2c4214e53ae46381a379dd120202a2b9e0b246ae1b57a3",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "db605ca27d78a7197317214bc3fdffa831787e56fab78caba848252436a55e26",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "4e0941bba9279a77a5dd89ed53434d9ab0f29ac7d55b190f9563f1f905f4eccd",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息",
+  "presentation": "election-paper.pptx"
+}

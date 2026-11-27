@@ -1,0 +1,38 @@
+{
+  "id": "night-music",
+  "title": "城市夜游音乐",
+  "status": "本轮交付并按反馈修订",
+  "feedback_summary": "用户本轮明确要求将这些案例上传",
+  "page_count": 3,
+  "archive": "night-music.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/night-music.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "963c341e234bc4259e8cf4e2cd76910aa98d5f58293e17bbf4e36f7235f12c8c",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4f12f492b3202221b82bd046512a5f995d70ef198dc92dbd673c2c72f438461d",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "dbacabd3d119e17d03fda11e0c1061603eb79d6cb3df2c2e6317baff26181514",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息",
+  "presentation": "night-music.pptx"
+}

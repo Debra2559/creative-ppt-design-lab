@@ -1,0 +1,38 @@
+{
+  "id": "election-voices",
+  "title": "班委竞选-声音成形",
+  "status": "方向认可后的延展",
+  "feedback_summary": "认可首个圣诞方向；修订用途后要求各风格继续两页内容",
+  "page_count": 3,
+  "archive": "election-voices.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/election-voices.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "945e5d1bbf21f695fb3f2c69c438413eec035091c817248a90e249830454e3c3",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "21198033bf260232cf15b149d2a411e668b71c8bc3ab53f219413ecb3f8e196a",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b464be35358d930f3ada991912a2a18309d5424dfdc55311b184364797cf8466",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息",
+  "presentation": "election-voices.pptx"
+}

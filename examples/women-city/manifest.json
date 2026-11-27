@@ -1,0 +1,38 @@
+{
+  "id": "women-city",
+  "title": "女性纪录-城市双联",
+  "status": "本轮交付并按反馈修订",
+  "feedback_summary": "用户本轮明确要求将这些案例上传",
+  "page_count": 3,
+  "archive": "women-city.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/women-city.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "273e7d73324347a7f152161752f360bb9294c4b0f42c7d9ace668d98cf4d8027",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "30d04276da40fe72d25a4a17ab86e1cb84a84383a3c20fbc2a380ac68ed9e365",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "6e2f34b1da26564a365ac052d39eaf682b22941faff85572dadc909487dd7862",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息",
+  "presentation": "women-city.pptx"
+}
