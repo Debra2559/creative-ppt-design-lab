@@ -19,7 +19,7 @@ creative-image-ppt/
 └── scripts/check_image_deck.py
 ```
 
-不便克隆仓库时，可在 [Release](https://github.com/Debra2559/creative-ppt-design-lab/releases/tag/v0.1.0) 下载 `creative-image-ppt-skill.zip`，解压后放入同一目录。不要只下载入口文件。当前仓库及 Release 为私有，使用者需要相应访问权限。
+不便克隆仓库时，可在 [Release](https://github.com/Debra2559/creative-ppt-design-lab/releases/tag/v0.1.0) 下载 `creative-image-ppt-skill.zip`，解压后放入同一目录。不要只下载入口文件。当前仓库及 Release 公开，使用者可直接访问。
 
 在新会话明确调用 `$creative-image-ppt`，让助手说明已读取该 skill。若未发现技能，先检查文件夹位置及入口文件；不要把“看到了名称”当成“完整方法已经加载”。其他支持技能的助手可按其自身规则安装；不支持技能加载时，可让助手阅读入口及所引用文件，但不保证自动发现和工具兼容。
 

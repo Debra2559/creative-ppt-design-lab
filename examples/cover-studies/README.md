@@ -1,17 +1,29 @@
-# 本轮原创风格封面研究
+# 四种原创风格案例
 
-状态：本轮原创样张，未标为最终审美确认。
+四个主题，每个主题含封面与两张内容页。内容为策划概念，不代表真实活动、成果或合作背书。
 
-用户要求本轮这些案例上传并尽量覆盖所有风格。
+[下载完整 PPTX、高清 PNG 与提示词](https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/cover-studies.zip)
 
-[下载 PPTX 与高清 PNG](https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/cover-studies.zip)
+## 山野来信
 
-人物、场景、产品与活动文案为设计概念，不代表真实经历、活动成果或合作背书。
+| 封面 | 内容页 |
+|---|---|
+| <img src="preview/page-01.webp" width="300" alt="山野来信 · 封面"> | <img src="preview/page-05.webp" width="300" alt="山野来信 · 内容页 1"><br><img src="preview/page-06.webp" width="300" alt="山野来信 · 内容页 2"> |
 
-![第 1 页](preview/page-01.webp)
+## 风从夏天来
 
-![第 2 页](preview/page-02.webp)
+| 封面 | 内容页 |
+|---|---|
+| <img src="preview/page-02.webp" width="300" alt="风从夏天来 · 封面"> | <img src="preview/page-11.webp" width="300" alt="风从夏天来 · 内容页 1"><br><img src="preview/page-12.webp" width="300" alt="风从夏天来 · 内容页 2"> |
 
-![第 3 页](preview/page-03.webp)
+## 允许自己慢一点
 
-![第 4 页](preview/page-04.webp)
+| 封面 | 内容页 |
+|---|---|
+| <img src="preview/page-03.webp" width="300" alt="允许自己慢一点 · 封面"> | <img src="preview/page-07.webp" width="300" alt="允许自己慢一点 · 内容页 1"><br><img src="preview/page-08.webp" width="300" alt="允许自己慢一点 · 内容页 2"> |
+
+## 下一站再生
+
+| 封面 | 内容页 |
+|---|---|
+| <img src="preview/page-04.webp" width="300" alt="下一站再生 · 封面"> | <img src="preview/page-09.webp" width="300" alt="下一站再生 · 内容页 1"><br><img src="preview/page-10.webp" width="300" alt="下一站再生 · 内容页 2"> |

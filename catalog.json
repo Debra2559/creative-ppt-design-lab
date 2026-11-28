@@ -1,6 +1,6 @@
 {
   "cases": 20,
-  "pages": 85,
+  "pages": 93,
   "items": [
     {
       "id": "moon-classroom",
@@ -909,10 +909,10 @@
     },
     {
       "id": "cover-studies",
-      "title": "本轮原创风格封面研究",
-      "status": "本轮原创样张，未标为最终审美确认",
-      "feedback_summary": "用户要求本轮这些案例上传并尽量覆盖所有风格",
-      "page_count": 4,
+      "title": "四种原创风格案例",
+      "status": "封面方向延展；用户授权收录本轮8张内容页",
+      "feedback_summary": "四种既有封面各延展2张内容页，完成后用户明确要求补到GitHub；不等于逐页审美最终确认",
+      "page_count": 12,
       "archive": "cover-studies.zip",
       "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/cover-studies.zip",
       "format": "整页图片型PPT；概念设计案例",
@@ -923,34 +923,161 @@
           "width": 1672,
           "height": 941,
           "sha256": "963433f029bcd49e15e67b7d01ed7cd3a330cc4379ca6b57321eb5030fa23b50",
-          "preview": "preview/page-01.webp"
+          "preview": "preview/page-01.webp",
+          "role": "封面",
+          "theme": "山野来信"
         },
         {
-          "page": 2,
+          "file": "images/page-05.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "e50058d6a8a68e093fd631aecd43b76dc90240f599fce993e9e443bd75d4d11f",
+          "preview": "preview/page-05.webp",
+          "role": "社群定位",
+          "theme": "山野来信",
+          "page": 2
+        },
+        {
+          "file": "images/page-06.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "6ae978450cc4c5c6cd0b9b3035faa9d5545e78d13e716f0c8a826fcccaa344e1",
+          "preview": "preview/page-06.webp",
+          "role": "四季活动",
+          "theme": "山野来信",
+          "page": 3
+        },
+        {
+          "page": 4,
           "file": "images/page-02.png",
           "width": 1672,
           "height": 941,
           "sha256": "486625efddd271e678f600bba89f1813c7d2f57f37ba61923eea4709aaf57572",
-          "preview": "preview/page-02.webp"
+          "preview": "preview/page-02.webp",
+          "role": "封面",
+          "theme": "风从夏天来"
         },
         {
-          "page": 3,
+          "file": "images/page-11.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "9e490b93e3ed460d8711edb5efb3714c7bbe2a9b97b434df2f5bf6095941ac7f",
+          "preview": "preview/page-11.webp",
+          "role": "活动概念",
+          "theme": "风从夏天来",
+          "page": 5
+        },
+        {
+          "file": "images/page-12.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "8fcdc69b57f3c536580f96c9104076772ac610a4f17516e4a6b78e38b79b0e3d",
+          "preview": "preview/page-12.webp",
+          "role": "一天的节奏",
+          "theme": "风从夏天来",
+          "page": 6
+        },
+        {
+          "page": 7,
           "file": "images/page-03.png",
           "width": 1672,
           "height": 941,
           "sha256": "4f9b1ea5988507a50ab7ea0b3e0c938a0cacd64dc5e4392eb1108c637fee8d01",
-          "preview": "preview/page-03.webp"
+          "preview": "preview/page-03.webp",
+          "role": "封面",
+          "theme": "允许自己慢一点"
         },
         {
-          "page": 4,
+          "file": "images/page-07.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "03f5ad0200db5e6ad0096c109e917917daceabfe8cf5146f5ccbe39ad5822f2a",
+          "preview": "preview/page-07.webp",
+          "role": "策展主张",
+          "theme": "允许自己慢一点",
+          "page": 8
+        },
+        {
+          "file": "images/page-08.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "d89a2d2aa105de75207bbd66cd7f1f63cb111af053bbf0491e3639e1439c5bf5",
+          "preview": "preview/page-08.webp",
+          "role": "观展体验",
+          "theme": "允许自己慢一点",
+          "page": 9
+        },
+        {
+          "page": 10,
           "file": "images/page-04.png",
           "width": 1672,
           "height": 941,
           "sha256": "e2ff71038fc2e7e3d0889a7fadc18751f07ec7ab1fee8e2f95b8ae0988570a62",
-          "preview": "preview/page-04.webp"
+          "preview": "preview/page-04.webp",
+          "role": "封面",
+          "theme": "下一站再生"
+        },
+        {
+          "file": "images/page-09.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "40c7f9ef9137cfe3cf6d9907f66e231ca279007e97fee850328dc4c72b8caf6e",
+          "preview": "preview/page-09.webp",
+          "role": "活动主张",
+          "theme": "下一站再生",
+          "page": 11
+        },
+        {
+          "file": "images/page-10.png",
+          "width": 1672,
+          "height": 941,
+          "sha256": "8cbca6f73ab2c19f1379da447e6240f291c41383a1b53a9bdd591cf76d171af6",
+          "preview": "preview/page-10.webp",
+          "role": "合作体验",
+          "theme": "下一站再生",
+          "page": 12
         }
       ],
-      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息"
+      "sanitization": "图像元数据清理；演示重新组装，不继承原文件备注或作者信息",
+      "groups": [
+        {
+          "id": "n",
+          "title": "山野来信",
+          "cover": "preview/page-01.webp",
+          "content": [
+            "preview/page-05.webp",
+            "preview/page-06.webp"
+          ]
+        },
+        {
+          "id": "s",
+          "title": "风从夏天来",
+          "cover": "preview/page-02.webp",
+          "content": [
+            "preview/page-11.webp",
+            "preview/page-12.webp"
+          ]
+        },
+        {
+          "id": "p",
+          "title": "允许自己慢一点",
+          "cover": "preview/page-03.webp",
+          "content": [
+            "preview/page-07.webp",
+            "preview/page-08.webp"
+          ]
+        },
+        {
+          "id": "r",
+          "title": "下一站再生",
+          "cover": "preview/page-04.webp",
+          "content": [
+            "preview/page-09.webp",
+            "preview/page-10.webp"
+          ]
+        }
+      ],
+      "presentation": "cover-studies.pptx"
     }
   ]
 }

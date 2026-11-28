@@ -1,6 +1,6 @@
 # 创意图片型 PPT 设计案例库
 
-20 组案例、85 张页面，以及可独立安装的 `creative-image-ppt` skill。
+20 组案例、93 张页面，以及可独立安装的 `creative-image-ppt` skill。
 
 收录已获正反馈的设计方向与其延展，以及本轮新增样张。**方向认可、内容延展、最新样张分别标记，不把它们都称为最终定稿。**
 
@@ -58,7 +58,10 @@
 | [共创活动-图形实验](examples/hackathon-graphic/README.md) | <img src="examples/hackathon-graphic/preview/page-01.webp" width="300" alt="共创活动-图形实验 · 封面"> | <img src="examples/hackathon-graphic/preview/page-02.webp" width="300" alt="共创活动-图形实验 · 内容页 1"><br><img src="examples/hackathon-graphic/preview/page-03.webp" width="300" alt="共创活动-图形实验 · 内容页 2"> |
 | [共创活动-编辑叙事](examples/hackathon-editorial/README.md) | <img src="examples/hackathon-editorial/preview/page-01.webp" width="300" alt="共创活动-编辑叙事 · 封面"> | <img src="examples/hackathon-editorial/preview/page-02.webp" width="300" alt="共创活动-编辑叙事 · 内容页 1"><br><img src="examples/hackathon-editorial/preview/page-03.webp" width="300" alt="共创活动-编辑叙事 · 内容页 2"> |
 | [共创活动-概念摄影](examples/hackathon-concept/README.md) | <img src="examples/hackathon-concept/preview/page-01.webp" width="300" alt="共创活动-概念摄影 · 封面"> | <img src="examples/hackathon-concept/preview/page-02.webp" width="300" alt="共创活动-概念摄影 · 内容页 1"><br><img src="examples/hackathon-concept/preview/page-03.webp" width="300" alt="共创活动-概念摄影 · 内容页 2"> |
-| [本轮原创风格封面研究](examples/cover-studies/README.md) | <img src="examples/cover-studies/preview/page-01.webp" width="145" alt="本轮原创风格封面研究 · 封面 1"> <img src="examples/cover-studies/preview/page-02.webp" width="145" alt="本轮原创风格封面研究 · 封面 2"><br><img src="examples/cover-studies/preview/page-03.webp" width="145" alt="本轮原创风格封面研究 · 封面 3"> <img src="examples/cover-studies/preview/page-04.webp" width="145" alt="本轮原创风格封面研究 · 封面 4"> |  |
+| [山野来信](examples/cover-studies/README.md#山野来信) | <img src="examples/cover-studies/preview/page-01.webp" width="300" alt="山野来信 · 封面"> | <img src="examples/cover-studies/preview/page-05.webp" width="300" alt="山野来信 · 内容页 1"><br><img src="examples/cover-studies/preview/page-06.webp" width="300" alt="山野来信 · 内容页 2"> |
+| [风从夏天来](examples/cover-studies/README.md#风从夏天来) | <img src="examples/cover-studies/preview/page-02.webp" width="300" alt="风从夏天来 · 封面"> | <img src="examples/cover-studies/preview/page-11.webp" width="300" alt="风从夏天来 · 内容页 1"><br><img src="examples/cover-studies/preview/page-12.webp" width="300" alt="风从夏天来 · 内容页 2"> |
+| [允许自己慢一点](examples/cover-studies/README.md#允许自己慢一点) | <img src="examples/cover-studies/preview/page-03.webp" width="300" alt="允许自己慢一点 · 封面"> | <img src="examples/cover-studies/preview/page-07.webp" width="300" alt="允许自己慢一点 · 内容页 1"><br><img src="examples/cover-studies/preview/page-08.webp" width="300" alt="允许自己慢一点 · 内容页 2"> |
+| [下一站再生](examples/cover-studies/README.md#下一站再生) | <img src="examples/cover-studies/preview/page-04.webp" width="300" alt="下一站再生 · 封面"> | <img src="examples/cover-studies/preview/page-09.webp" width="300" alt="下一站再生 · 内容页 1"><br><img src="examples/cover-studies/preview/page-10.webp" width="300" alt="下一站再生 · 内容页 2"> |
 
 ## Skill
 
@@ -66,7 +69,7 @@
 
 仓库中的 skill 保持纯文字设计方法，不附第三方参考图片或字库文件。案例预览单独存放，不是每次必须复用的模板。
 
-安装方法、工具条件、完整示例和复现标准见[使用指南](docs/USAGE.md)。仓库目前为私有，其他使用者需先获得访问权限。
+安装方法、工具条件、完整示例和复现标准见[使用指南](docs/USAGE.md)。仓库当前公开，使用者可直接阅读与下载。
 
 ## 文件组织
 
@@ -74,7 +77,7 @@
 - `skills/creative-image-ppt/`：skill、设计方法及图片型演示检查器。
 - `docs/SANITIZATION.md`：脱敏范围与交付说明。
 - `docs/USAGE.md`：安装、适用场景、调用示例、制作方法与验收标准。
-- 私有 Release：每组案例的 PPTX 与高清 PNG；仓库不重复保存大型原文件。
+- Release：每组案例的 PPTX 与高清 PNG；仓库不重复保存大型原文件。
 
 ## 使用说明
 

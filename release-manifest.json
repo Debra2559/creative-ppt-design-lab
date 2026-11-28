@@ -1,7 +1,7 @@
 {
   "version": "v0.1.0",
   "cases": 20,
-  "pages": 85,
+  "pages": 93,
   "presentations": 20,
   "skill": "creative-image-ppt",
   "assets": [
@@ -12,8 +12,8 @@
     },
     {
       "name": "cover-studies.zip",
-      "bytes": 20945326,
-      "sha256": "cffba3a83974fb9a707eb1cb09c294f25cce215f478450f898e9ad2fc6abbced"
+      "bytes": 75544473,
+      "sha256": "8301a8ee185e26ec1e4b46b40b326730146be60ae82a622b2ad1956eb68e0b9c"
     },
     {
       "name": "creative-image-ppt-skill.zip",
