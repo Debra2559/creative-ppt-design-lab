@@ -1,6 +1,6 @@
 # 创意图片型 PPT 设计案例库
 
-18 组案例、79 张页面，以及可独立安装的 `creative-image-ppt` skill。
+20 组案例、85 张页面，以及可独立安装的 `creative-image-ppt` skill。
 
 收录已获正反馈的设计方向与其延展，以及本轮新增样张。**方向认可、内容延展、最新样张分别标记，不把它们都称为最终定稿。**
 
@@ -41,6 +41,8 @@
 
 | 案例 | 封面 | 内容页 |
 |---|---|---|
+| [月球任务课堂](examples/moon-classroom/README.md) | <img src="examples/moon-classroom/preview/page-01.webp" width="300" alt="月球任务课堂 · 封面"> | <img src="examples/moon-classroom/preview/page-02.webp" width="300" alt="月球任务课堂 · 内容页 1"><br><img src="examples/moon-classroom/preview/page-03.webp" width="300" alt="月球任务课堂 · 内容页 2"> |
+| [隅间社区咖啡](examples/neighborhood-coffee/README.md) | <img src="examples/neighborhood-coffee/preview/page-01.webp" width="300" alt="隅间社区咖啡 · 封面"> | <img src="examples/neighborhood-coffee/preview/page-02.webp" width="300" alt="隅间社区咖啡 · 内容页 1"><br><img src="examples/neighborhood-coffee/preview/page-03.webp" width="300" alt="隅间社区咖啡 · 内容页 2"> |
 | [城市夜游音乐](examples/night-music/README.md) | <img src="examples/night-music/preview/page-01.webp" width="300" alt="城市夜游音乐 · 封面"> | <img src="examples/night-music/preview/page-02.webp" width="300" alt="城市夜游音乐 · 内容页 1"><br><img src="examples/night-music/preview/page-03.webp" width="300" alt="城市夜游音乐 · 内容页 2"> |
 | [女性纪录-海岸跨栏](examples/women-coast/README.md) | <img src="examples/women-coast/preview/page-01.webp" width="300" alt="女性纪录-海岸跨栏 · 封面"> | <img src="examples/women-coast/preview/page-02.webp" width="300" alt="女性纪录-海岸跨栏 · 内容页 1"><br><img src="examples/women-coast/preview/page-03.webp" width="300" alt="女性纪录-海岸跨栏 · 内容页 2"> |
 | [女性纪录-城市双联](examples/women-city/README.md) | <img src="examples/women-city/preview/page-01.webp" width="300" alt="女性纪录-城市双联 · 封面"> | <img src="examples/women-city/preview/page-02.webp" width="300" alt="女性纪录-城市双联 · 内容页 1"><br><img src="examples/women-city/preview/page-03.webp" width="300" alt="女性纪录-城市双联 · 内容页 2"> |

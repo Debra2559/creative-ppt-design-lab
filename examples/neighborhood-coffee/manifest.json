@@ -1,0 +1,40 @@
+{
+  "id": "neighborhood-coffee",
+  "title": "隅间社区咖啡",
+  "category": "消费品牌策划",
+  "status": "用户认可并授权收录",
+  "feedback_summary": "用户认可本案例并要求与另一套一起上传GitHub；不额外标记为最终定稿",
+  "page_count": 3,
+  "archive": "neighborhood-coffee.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/neighborhood-coffee.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e6382629a8060c3d7a846a89da2a4c71bbec73ed21271759f00b55cf886bad6f",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a173fa2df089a6b59fc5351dc41463dda4599c9005a9e0bf60049c42158908ba",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d1b2693479db6887594f5fe8cebbea8125623e294b158fcf174ea70356c8801f",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "source": "内置图像工具生成的概念画面，后期统一页脚与页码；未使用第三方参考截图",
+  "sanitization": "图片非必要元数据清理；从整页图重新组装PPTX，作者与备注采用中性说明",
+  "presentation": "neighborhood-coffee.pptx"
+}

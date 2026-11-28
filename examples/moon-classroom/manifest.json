@@ -1,0 +1,44 @@
+{
+  "id": "moon-classroom",
+  "title": "月球任务课堂",
+  "category": "教育科普课程",
+  "status": "用户认可并授权收录",
+  "feedback_summary": "用户认可本案例并要求与另一套一起上传GitHub；不额外标记为最终定稿",
+  "page_count": 3,
+  "archive": "moon-classroom.zip",
+  "download": "https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/moon-classroom.zip",
+  "format": "整页图片型PPT；概念设计案例",
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-01.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "8966229b8733dae1a24a8414809acf5f35073e3f9d0fea2c6c94deb9094fe7eb",
+      "preview": "preview/page-01.webp"
+    },
+    {
+      "page": 2,
+      "file": "images/page-02.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "dd18ebee5081f8570d7a62828941a68bba9c34c7f0740781479cdef4e0638217",
+      "preview": "preview/page-02.webp"
+    },
+    {
+      "page": 3,
+      "file": "images/page-03.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "127e871cfa171eee25eec0520889c827be9f27698cdf597e7917d4842150b6b4",
+      "preview": "preview/page-03.webp"
+    }
+  ],
+  "source": "内置图像工具生成的概念画面，后期统一页脚与页码；未使用第三方参考截图",
+  "sanitization": "图片非必要元数据清理；从整页图重新组装PPTX，作者与备注采用中性说明",
+  "presentation": "moon-classroom.pptx",
+  "content_sources": [
+    "https://science.nasa.gov/moon/moon-phases/",
+    "https://www.nasa.gov/stem-content/lunar-phases-simulation/"
+  ]
+}

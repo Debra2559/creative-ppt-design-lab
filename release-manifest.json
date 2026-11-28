@@ -1,8 +1,8 @@
 {
   "version": "v0.1.0",
-  "cases": 18,
-  "pages": 79,
-  "presentations": 18,
+  "cases": 20,
+  "pages": 85,
+  "presentations": 20,
   "skill": "creative-image-ppt",
   "assets": [
     {
@@ -64,6 +64,16 @@
       "name": "hackathon-graphic.zip",
       "bytes": 67686977,
       "sha256": "91fc43224fd30aef30d8524a5b1e2cfc9f6ba30b45b87a709d379d36905ff7b3"
+    },
+    {
+      "name": "moon-classroom.zip",
+      "bytes": 20644079,
+      "sha256": "1949ffe50ab2739359c28389c7b073dc49686f5de79a73928e52726c316f4210"
+    },
+    {
+      "name": "neighborhood-coffee.zip",
+      "bytes": 21660076,
+      "sha256": "74f37ba70484eb6620a01893afce8272a92ebb3b1723d0c2d30171f19ea5b0ba"
     },
     {
       "name": "night-music.zip",
