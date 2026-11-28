@@ -1,15 +1,48 @@
 # 创意图片型 PPT 设计案例库
 
-18 组案例、79 张页面，以及可独立安装的 `creative-image-ppt` skill。
+20 组案例、85 张页面，以及可独立安装的 `creative-image-ppt` skill。
 
 收录已获正反馈的设计方向与其延展，以及本轮新增样张。**方向认可、内容延展、最新样张分别标记，不把它们都称为最终定稿。**
 
-[浏览全部案例](catalog.json) · [下载高清文件](https://github.com/Debra2559/creative-ppt-design-lab/releases/tag/v0.1.0) · [查看 skill](skills/creative-image-ppt/SKILL.md)
+[使用指南与场景选择](docs/USAGE.md) · [浏览全部案例](catalog.json) · [下载高清文件](https://github.com/Debra2559/creative-ppt-design-lab/releases/tag/v0.1.0) · [查看 skill](skills/creative-image-ppt/SKILL.md)
+
+## 这个 skill 做什么
+
+把一个主题、一份旧 PPT 或零散想法，转成有内容叙事、统一视觉和逐页变化的图片型 PPT。助手负责内容整理、方向比较、母版、图像生成、修订和文件检查；不是给旧文字套同一张背景。
+
+| 适用任务 | 设计重点 |
+|---|---|
+| 活动策划、招商、品牌营销 | 活动体验、参与理由、合作价值、执行流程 |
+| 文旅、城市、展览、空间 | 在地文化、路线、材料与可参与体验 |
+| 产品发布、品牌介绍 | 准确产品形象、核心主张、使用场景 |
+| 校园竞选、个人演讲、观点分享 | 明确主张、人物特色、证据与行动 |
+| 作品集、人物纪录、生活方式 | 真实作品、摄影叙事与阅读节奏 |
+
+大量财务数字、科研公式、复杂技术图或需要频繁编辑的内容，采用原生图表与视觉页混合制作；不要整页生图后牺牲准确性和编辑能力。
+
+## 怎么开始
+
+1. [安装完整 skill 文件夹并检查工具条件](docs/USAGE.md#安装与工具条件)。仅复制 `SKILL.md` 会漏掉设计方法和验收脚本。
+2. 附上主题、旧稿或素材，在支持该 skill 的助手中发送下面的指令。
+3. 接收一套主案、逐页图片与预览；按需要指定先审内容或先看封面。
+
+```text
+使用 $creative-image-ppt，为「城市夜游音乐活动」制作一份品牌合作提案。
+面向潜在赞助方，目标是争取合作沟通，约 10 页，16:9，用于屏幕演示。
+请自主策划内容和视觉，重点讲清体验、合作价值和执行流程；未确认事实明确标注拟定。
+直接交付 PPTX、逐页 PNG 和整套预览；封面与内容页更换镜头，保持字体、标识和母版统一。
+```
+
+只给主题也可以开始；受众、目标、观看方式和真实素材越明确，首轮越容易贴合需求。默认自主成稿，不要求用户逐页调试；明确要求“先确认内容”“先看封面”时，按该阶段交付。
+
+**复现重点是制作流程与质量检查，不是复制案例构图。** 图片生成与编辑工具、演示导出能力、中文字体和视觉审查都会影响结果。skill 不附带模型、工具账号或字体，也不保证不同环境得到相同画面或一次满足所有审美要求。[完整输入示例、风格选择与验收方法 →](docs/USAGE.md)
 
 ## 案例预览
 
 | 案例 | 封面 | 内容页 |
 |---|---|---|
+| [月球任务课堂](examples/moon-classroom/README.md) | 用户认可并授权收录<br>3 页 · [PPTX / PNG](https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/moon-classroom.zip) | <img src="examples/moon-classroom/preview/page-01.webp" width="300" alt="月球任务课堂"> |
+| [隅间社区咖啡](examples/neighborhood-coffee/README.md) | 用户认可并授权收录<br>3 页 · [PPTX / PNG](https://github.com/Debra2559/creative-ppt-design-lab/releases/download/v0.1.0/neighborhood-coffee.zip) | <img src="examples/neighborhood-coffee/preview/page-01.webp" width="300" alt="隅间社区咖啡"> |
 | [城市夜游音乐](examples/night-music/README.md) | <img src="examples/night-music/preview/page-01.webp" width="300" alt="城市夜游音乐 · 封面"> | <img src="examples/night-music/preview/page-02.webp" width="300" alt="城市夜游音乐 · 内容页 1"><br><img src="examples/night-music/preview/page-03.webp" width="300" alt="城市夜游音乐 · 内容页 2"> |
 | [女性纪录-海岸跨栏](examples/women-coast/README.md) | <img src="examples/women-coast/preview/page-01.webp" width="300" alt="女性纪录-海岸跨栏 · 封面"> | <img src="examples/women-coast/preview/page-02.webp" width="300" alt="女性纪录-海岸跨栏 · 内容页 1"><br><img src="examples/women-coast/preview/page-03.webp" width="300" alt="女性纪录-海岸跨栏 · 内容页 2"> |
 | [女性纪录-城市双联](examples/women-city/README.md) | <img src="examples/women-city/preview/page-01.webp" width="300" alt="女性纪录-城市双联 · 封面"> | <img src="examples/women-city/preview/page-02.webp" width="300" alt="女性纪录-城市双联 · 内容页 1"><br><img src="examples/women-city/preview/page-03.webp" width="300" alt="女性纪录-城市双联 · 内容页 2"> |
@@ -35,13 +68,14 @@
 
 仓库中的 skill 保持纯文字设计方法，不附第三方参考图片或字库文件。案例预览单独存放，不是每次必须复用的模板。
 
-将 `skills/creative-image-ppt` 目录安装到自己的 Codex skills 目录即可使用。
+安装方法、工具条件、完整示例和复现标准见[使用指南](docs/USAGE.md)。仓库目前为私有，其他使用者需先获得访问权限。
 
 ## 文件组织
 
 - `examples/`：轻量预览、逐页索引和反馈状态。
 - `skills/creative-image-ppt/`：skill、设计方法及图片型演示检查器。
 - `docs/SANITIZATION.md`：脱敏范围与交付说明。
+- `docs/USAGE.md`：安装、适用场景、调用示例、制作方法与验收标准。
 - 私有 Release：每组案例的 PPTX 与高清 PNG；仓库不重复保存大型原文件。
 
 ## 使用说明
