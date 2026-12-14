@@ -13,13 +13,17 @@ creative-image-ppt/
 ├── SKILL.md
 ├── agents/openai.yaml
 ├── references/
+│   ├── content-pages.md
 │   ├── design-decisions.md
 │   ├── production-contracts.md
+│   ├── style-cases.md
 │   └── visual-design-methods.md
-└── scripts/check_image_deck.py
+└── scripts/
+    ├── check_image_deck.py
+    └── preview_covers.py
 ```
 
-不便克隆仓库时，可在 [Release](https://github.com/Debra2559/creative-ppt-design-lab/releases/tag/v0.1.0) 下载 `creative-image-ppt-skill.zip`，解压后放入同一目录。不要只下载入口文件。当前仓库及 Release 公开，使用者可直接访问。
+也可以[下载 main 分支压缩包](https://github.com/Debra2559/creative-ppt-design-lab/archive/refs/heads/main.zip)，解压后只复制 `skills/creative-image-ppt` 整个文件夹。历史版本 [v0.1.0](https://github.com/Debra2559/creative-ppt-design-lab/releases/tag/v0.1.0) 保留了当时的安装包。
 
 在新会话明确调用 `$creative-image-ppt`，让助手说明已读取该 skill。若未发现技能，先检查文件夹位置及入口文件；不要把“看到了名称”当成“完整方法已经加载”。其他支持技能的助手可按其自身规则安装；不支持技能加载时，可让助手阅读入口及所引用文件，但不保证自动发现和工具兼容。
 
@@ -71,18 +75,18 @@ skill 不包含图片模型、付费额度、API 密钥、专有字库或特定�
 | 品牌、产品、人物、场地素材 | 保留真实辨识度；缺少时注明概念画面 |
 | 喜欢的案例及具体理由 | 例如“喜欢层次和字体反差”，比“做高级一点”更可执行 |
 
-没有指定审稿方式时，默认助手自主策划、内部比较、检查并交付一套主案。说“先确认内容”“先看封面”“一页一页给我”则切换到对应审核阶段；已有认可页面不重新设计。
+整套演示默认先交逐页文案和封面样图，两项均确认后再制作内页。只选定封面时保留该选择，等待文案确认。若指定先看其中一项，就按指定顺序审核。只做单页或局部修改时保留已认可的部分。
 
 ## 可直接复制的调用示例
 
-### 只有主题，直接成稿
+### 明确跳过本次审核，直接成稿
 
 ```text
 使用 $creative-image-ppt，为「城市夜游音乐活动」制作品牌合作提案。
 受众是潜在赞助方，目标是争取合作沟通，约 10 页，16:9，用于屏幕演示。
 内容和设计由你策划；未确认的规模、场地、报价都写成拟定，不编造往期成果。
 请自主比较不同视觉方向，选一套能延展到正文的主案。
-直接交付 PPTX、逐页 PNG 和整套预览；有价值的封面备选单独保留。
+本次不用确认，直接制作全套并交付 PPTX、逐页 PNG 和整套预览。封面备选单独保留。
 ```
 
 ### 旧版 PPT 改版
@@ -112,14 +116,14 @@ skill 不包含图片模型、付费额度、API 密钥、专有字库或特定�
 ```text
 使用 $creative-image-ppt，为「校园班委竞选」制作 PPT。
 先给逐页标题、正文和拟定项，不生成页面图片。
-等我确认内容后，再给封面、普通正文和信息较多页面的样张，确认风格后完成全套。
+等我确认文案后，再给封面样图。封面也确认后，继续制作内页并完成全套。
 ```
 
 ## 如何做出案例中的质量
 
 不是靠一句“惊艳、高级”，而是让助手完成以下可观察的工作。
 
-主题/旧稿 --(识别受众与任务)--> 逐页实际内容 --(研究与方向比较)--> 分镜与母版 --(代表页修订)--> 全套页面 --(实际导出和检查)--> 成稿。
+主题或旧稿 → 逐页文案与封面样图 → 两项确认或本次明确免审 → 分镜与母版 → 代表页检查 → 全套制作与导出验证。
 
 | 阶段 | 应看到的产出 | 需要拦住的问题 |
 |---|---|---|
@@ -194,7 +198,10 @@ python3 scripts/check_image_deck.py delivery/manifest.json --report delivery/che
 | 文件 | 用途 |
 |---|---|
 | [SKILL.md](../skills/creative-image-ppt/SKILL.md) | 助手入口、输入处理、工作模式和完整制作流程 |
-| [设计判断与自检](../skills/creative-image-ppt/references/design-decisions.md) | 选方向、找缺陷和逐页修订 |
+| [设计判断与自检](../skills/creative-image-ppt/references/design-decisions.md) | 字体、配色、图文融合和逐页修订 |
+| [正文页设计](../skills/creative-image-ppt/references/content-pages.md) | 按阅读任务选用 16 种正文结构，分别检查投屏和阅读版 |
+| [扩展风格与公开案例](../skills/creative-image-ppt/references/style-cases.md) | 选择适合主题与场景的视觉风格 |
+| [本地图片对照](../skills/creative-image-ppt/references/production-contracts.md#可选的本地对照页) | 用预览脚本对照多个版本的 PNG |
 | [视觉设计方法库](../skills/creative-image-ppt/references/visual-design-methods.md) | 从主题选择摄影、插画、拼贴与叙事方法 |
 | [制作与验收](../skills/creative-image-ppt/references/production-contracts.md) | 母版、逐页提示词、制作记录与交付检查 |
 | [案例预览](../README.md#案例预览) | 观察封面和内容页如何属于同一套设计 |
