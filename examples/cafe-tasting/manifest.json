@@ -1,0 +1,47 @@
+{
+  "id": "cafe-tasting",
+  "title": "街角咖啡店",
+  "category": "生活方式与饮品教学",
+  "status": "试饮手记页的字体与配色获正向反馈，其余为教学延展",
+  "feedback_summary": "试饮手记页的字体与配色获正向反馈，其余为教学延展。仅展示选页，未标记整套定稿。",
+  "page_count": 3,
+  "format": "WebP 设计预览",
+  "pages": [
+    {
+      "page": 1,
+      "role": "内容页",
+      "title": "试饮手记：刚烤好的面包",
+      "variant": "02C",
+      "file": "preview/page-01.webp",
+      "preview": "preview/page-01.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "a067a6680519ed6da9fc18d7f911a8a02585d9bbca3eeef32779308151df3533"
+    },
+    {
+      "page": 2,
+      "role": "内容页",
+      "title": "第一次手冲，先记住三个动作",
+      "variant": "06C",
+      "file": "preview/page-02.webp",
+      "preview": "preview/page-02.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "f883a5499cd582b664cdf9b7f3811193587d6c6b9d49c3e9ff6a83e81864cdf4"
+    },
+    {
+      "page": 3,
+      "role": "内容页",
+      "title": "一杯冰拿铁，先看三层",
+      "variant": "09C",
+      "file": "preview/page-03.webp",
+      "preview": "preview/page-03.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "9f6c3c8c083a25832f7137fb78866047b00fb786c93310fae3040ec9049acf8b"
+    }
+  ],
+  "source": "本项目使用 AI 图像工具制作的概念设计。人物与试饮笔记均为虚构，手冲和分层画面为教学示意。",
+  "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+  "content_sources": []
+}

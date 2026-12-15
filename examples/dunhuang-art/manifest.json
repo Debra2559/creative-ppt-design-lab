@@ -1,0 +1,47 @@
+{
+  "id": "dunhuang-art",
+  "title": "一眼千年，梦回敦煌",
+  "category": "文化展览",
+  "status": "三款封面方向获认可",
+  "feedback_summary": "三款封面方向获认可。仅展示选页，未标记整套定稿。",
+  "page_count": 3,
+  "format": "WebP 设计预览",
+  "pages": [
+    {
+      "page": 1,
+      "role": "封面",
+      "title": "矿彩飞天",
+      "variant": "A1",
+      "file": "preview/page-01.webp",
+      "preview": "preview/page-01.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "33d8e07646905081b43d05933e82ad630217eecc3d929bc526508bae1cf41097"
+    },
+    {
+      "page": 2,
+      "role": "封面",
+      "title": "暮色题壁",
+      "variant": "B3",
+      "file": "preview/page-02.webp",
+      "preview": "preview/page-02.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "a25814c585bc9ef3865d5e040a19588da72af350c2060c9fcc4a817c8643c4e4"
+    },
+    {
+      "page": 3,
+      "role": "封面",
+      "title": "莲花藻井",
+      "variant": "C",
+      "file": "preview/page-03.webp",
+      "preview": "preview/page-03.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "af68be56fabd5a65e4bcea5ee52fa4a2423017a14e996eda1d4473de23ce4449"
+    }
+  ],
+  "source": "本项目使用 AI 图像工具制作的概念设计。敦煌题材的创作示意，未使用洞窟原作照片。",
+  "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+  "content_sources": []
+}

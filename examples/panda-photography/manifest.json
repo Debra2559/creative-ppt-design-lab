@@ -1,0 +1,47 @@
+{
+  "id": "panda-photography",
+  "title": "小熊猫摄影课",
+  "category": "儿童摄影教学",
+  "status": "拍摄步骤页的字体与配色获正向反馈，其余为教学延展",
+  "feedback_summary": "拍摄步骤页的字体与配色获正向反馈，其余为教学延展。仅展示选页，未标记整套定稿。",
+  "page_count": 3,
+  "format": "WebP 设计预览",
+  "pages": [
+    {
+      "page": 1,
+      "role": "内容页",
+      "title": "躲到树后，拍一只小瓢虫",
+      "variant": "06B",
+      "file": "preview/page-01.webp",
+      "preview": "preview/page-01.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "4c9c4aeee2a96dce1c8350edfb58e86038c60537f41dbb39b59309440cf5281e"
+    },
+    {
+      "page": 2,
+      "role": "内容页",
+      "title": "小兔子头上，怎么长出树了？",
+      "variant": "15B",
+      "file": "preview/page-02.webp",
+      "preview": "preview/page-02.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "e9d3743622b6a0e87da45c3ac9c47cfe974e1b4e5fa31907432b5cc142d7e712"
+    },
+    {
+      "page": 3,
+      "role": "内容页",
+      "title": "把今天的春天挂起来",
+      "variant": "16B",
+      "file": "preview/page-03.webp",
+      "preview": "preview/page-03.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "cf16029b64dd398614e4938894a5c06bb5a2946879e8da14526323becea5770e"
+    }
+  ],
+  "source": "本项目使用 AI 图像工具制作的概念设计。毛毡角色和户外场景均为虚构。",
+  "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+  "content_sources": []
+}

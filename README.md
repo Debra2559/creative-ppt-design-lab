@@ -1,10 +1,49 @@
 # 创意图片型 PPT 设计案例库
 
-20 组案例、93 张页面，以及可独立安装的 `creative-image-ppt` skill。
+**27 组案例 · 113 张页面**　[使用指南](docs/USAGE.md) · [查看 Skill](skills/creative-image-ppt/SKILL.md) · [全部案例](catalog.json) · [往期高清文件](https://github.com/Debra2559/creative-ppt-design-lab/releases/tag/v0.1.0)
 
-收录已获正反馈的设计方向与其延展，以及本轮新增样张。**方向认可、内容延展、最新样张分别标记，不把它们都称为最终定稿。**
+## 本期精选
 
-[使用指南与场景选择](docs/USAGE.md) · [浏览全部案例](catalog.json) · [下载高清文件](https://github.com/Debra2559/creative-ppt-design-lab/releases/tag/v0.1.0) · [查看 skill](skills/creative-image-ppt/SKILL.md)
+7 组概念设计，7 张封面与 13 张内容页。点击图片放大，点击题名查看同组作品和素材说明。
+
+### 封面里的题字
+
+| [一眼千年，梦回敦煌 · 矿彩飞天](examples/dunhuang-art/README.md) | [从花田到花店 · 晨光花田](examples/dounan-flowers/README.md) |
+| --- | --- |
+| [![一眼千年，梦回敦煌 · 封面 · 矿彩飞天](examples/dunhuang-art/preview/page-01.webp)](examples/dunhuang-art/preview/page-01.webp) | [![从花田到花店 · 封面 · 凌晨四点，花市醒了](examples/dounan-flowers/preview/page-01.webp)](examples/dounan-flowers/preview/page-01.webp) |
+
+再看两种敦煌题字。暮色里，横题收进洞口暗部。莲花旁，两列竖题沿着藻井边缘排开。
+
+| 暮色题壁 | 莲花藻井 |
+| --- | --- |
+| [![一眼千年，梦回敦煌 · 封面 · 暮色题壁](examples/dunhuang-art/preview/page-02.webp)](examples/dunhuang-art/preview/page-02.webp) | [![一眼千年，梦回敦煌 · 封面 · 莲花藻井](examples/dunhuang-art/preview/page-03.webp)](examples/dunhuang-art/preview/page-03.webp) |
+
+### 两种内容页，两种读法
+
+| [小熊猫摄影课 · 跟着红色找瓢虫](examples/panda-photography/README.md) | [街角咖啡店 · 在窗边读试饮手记](examples/cafe-tasting/README.md) |
+| --- | --- |
+| [![小熊猫摄影课 · 内容页 · 躲到树后，拍一只小瓢虫](examples/panda-photography/preview/page-01.webp)](examples/panda-photography/preview/page-01.webp) | [![街角咖啡店 · 内容页 · 试饮手记：刚烤好的面包](examples/cafe-tasting/preview/page-01.webp)](examples/cafe-tasting/preview/page-01.webp) |
+
+### 从封面到内页
+
+左列看主题，右列看讲解。[青花瓷](examples/blue-porcelain/README.md)用引线标出器形，[拖延心理学](examples/sloth-writing/README.md)用连续动作讲循环，[鲸落之后](examples/whale-fall/README.md)从深海全景切到生物细节。
+
+| 封面 | 内容页 |
+| --- | --- |
+| [![一件青花瓷的诞生 · 封面 · 一件青花瓷的诞生](examples/blue-porcelain/preview/page-01.webp)](examples/blue-porcelain/preview/page-01.webp) | [![一件青花瓷的诞生 · 内容页 · 一只瓶，分三处看](examples/blue-porcelain/preview/page-04.webp)](examples/blue-porcelain/preview/page-04.webp) |
+| [![为什么总想明天再做？ · 封面 · 为什么总想明天再做？](examples/sloth-writing/preview/page-01.webp)](examples/sloth-writing/preview/page-01.webp) | [![为什么总想明天再做？ · 内容页 · 一拖再拖的循环](examples/sloth-writing/preview/page-02.webp)](examples/sloth-writing/preview/page-02.webp) |
+| [![鲸落之后 · 封面 · 鲸落之后](examples/whale-fall/preview/page-01.webp)](examples/whale-fall/preview/page-01.webp) | [![鲸落之后 · 内容页 · 没有嘴，食骨蠕虫怎么吃？](examples/whale-fall/preview/page-03.webp)](examples/whale-fall/preview/page-03.webp) |
+
+### 内容页细节
+
+| 动作与观察 | 对照与练习 |
+| --- | --- |
+| [![一件青花瓷的诞生 · 内容页 · 一团泥，怎样变成碗？](examples/blue-porcelain/preview/page-02.webp)](examples/blue-porcelain/preview/page-02.webp) | [![一件青花瓷的诞生 · 内容页 · 青花的蓝，从哪来？](examples/blue-porcelain/preview/page-03.webp)](examples/blue-porcelain/preview/page-03.webp) |
+| [![小熊猫摄影课 · 内容页 · 小兔子头上，怎么长出树了？](examples/panda-photography/preview/page-02.webp)](examples/panda-photography/preview/page-02.webp) | [![小熊猫摄影课 · 内容页 · 把今天的春天挂起来](examples/panda-photography/preview/page-03.webp)](examples/panda-photography/preview/page-03.webp) |
+| [![街角咖啡店 · 内容页 · 第一次手冲，先记住三个动作](examples/cafe-tasting/preview/page-02.webp)](examples/cafe-tasting/preview/page-02.webp) | [![街角咖啡店 · 内容页 · 一杯冰拿铁，先看三层](examples/cafe-tasting/preview/page-03.webp)](examples/cafe-tasting/preview/page-03.webp) |
+| [![鲸落之后 · 内容页 · 谁先抵达鲸落现场？](examples/whale-fall/preview/page-02.webp)](examples/whale-fall/preview/page-02.webp) | [![为什么总想明天再做？ · 内容页 · 先写一句，再想整篇](examples/sloth-writing/preview/page-03.webp)](examples/sloth-writing/preview/page-03.webp) |
+
+本期展示 AI 辅助制作的概念样张。各组案例页标明素材来源、已获认可的方向和延展范围。
 
 ## 这个 skill 做什么
 
@@ -78,7 +117,7 @@
 - `skills/creative-image-ppt/`：skill、设计方法及图片型演示检查器。
 - `docs/SANITIZATION.md`：脱敏范围与交付说明。
 - `docs/USAGE.md`：安装、适用场景、调用示例、制作方法与验收标准。
-- Release：每组案例的 PPTX 与高清 PNG；仓库不重复保存大型原文件。
+- Release v0.1.0 保留往期 20 组案例的 PPTX 与高清 PNG。本期预览的尺寸和 SHA-256 记录在各组 manifest.json 中。
 
 ## 使用说明
 

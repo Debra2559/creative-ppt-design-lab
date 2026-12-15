@@ -1,7 +1,324 @@
 {
-  "cases": 20,
-  "pages": 93,
+  "cases": 27,
+  "pages": 113,
   "items": [
+    {
+      "id": "dunhuang-art",
+      "title": "一眼千年，梦回敦煌",
+      "category": "文化展览",
+      "status": "三款封面方向获认可",
+      "feedback_summary": "三款封面方向获认可。仅展示选页，未标记整套定稿。",
+      "page_count": 3,
+      "format": "WebP 设计预览",
+      "pages": [
+        {
+          "page": 1,
+          "role": "封面",
+          "title": "矿彩飞天",
+          "variant": "A1",
+          "file": "preview/page-01.webp",
+          "preview": "preview/page-01.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "33d8e07646905081b43d05933e82ad630217eecc3d929bc526508bae1cf41097"
+        },
+        {
+          "page": 2,
+          "role": "封面",
+          "title": "暮色题壁",
+          "variant": "B3",
+          "file": "preview/page-02.webp",
+          "preview": "preview/page-02.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "a25814c585bc9ef3865d5e040a19588da72af350c2060c9fcc4a817c8643c4e4"
+        },
+        {
+          "page": 3,
+          "role": "封面",
+          "title": "莲花藻井",
+          "variant": "C",
+          "file": "preview/page-03.webp",
+          "preview": "preview/page-03.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "af68be56fabd5a65e4bcea5ee52fa4a2423017a14e996eda1d4473de23ce4449"
+        }
+      ],
+      "source": "本项目使用 AI 图像工具制作的概念设计。敦煌题材的创作示意，未使用洞窟原作照片。",
+      "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+      "content_sources": []
+    },
+    {
+      "id": "dounan-flowers",
+      "title": "从花田到花店",
+      "category": "产业纪实",
+      "status": "无黑底的副标题方向获正向反馈",
+      "feedback_summary": "无黑底的副标题方向获正向反馈。仅展示选页，未标记整套定稿。",
+      "page_count": 1,
+      "format": "WebP 设计预览",
+      "pages": [
+        {
+          "page": 1,
+          "role": "封面",
+          "title": "凌晨四点，花市醒了",
+          "variant": "A2c",
+          "file": "preview/page-01.webp",
+          "preview": "preview/page-01.webp",
+          "width": 1440,
+          "height": 811,
+          "sha256": "348ac85112ec10fc44679ececa756be54e3f1a57700a4da261f15dfcb74b5904"
+        }
+      ],
+      "source": "本项目使用 AI 图像工具制作的概念设计。人物、花田与车辆均为概念画面，未在斗南实地拍摄。",
+      "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+      "content_sources": []
+    },
+    {
+      "id": "panda-photography",
+      "title": "小熊猫摄影课",
+      "category": "儿童摄影教学",
+      "status": "拍摄步骤页的字体与配色获正向反馈，其余为教学延展",
+      "feedback_summary": "拍摄步骤页的字体与配色获正向反馈，其余为教学延展。仅展示选页，未标记整套定稿。",
+      "page_count": 3,
+      "format": "WebP 设计预览",
+      "pages": [
+        {
+          "page": 1,
+          "role": "内容页",
+          "title": "躲到树后，拍一只小瓢虫",
+          "variant": "06B",
+          "file": "preview/page-01.webp",
+          "preview": "preview/page-01.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "4c9c4aeee2a96dce1c8350edfb58e86038c60537f41dbb39b59309440cf5281e"
+        },
+        {
+          "page": 2,
+          "role": "内容页",
+          "title": "小兔子头上，怎么长出树了？",
+          "variant": "15B",
+          "file": "preview/page-02.webp",
+          "preview": "preview/page-02.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "e9d3743622b6a0e87da45c3ac9c47cfe974e1b4e5fa31907432b5cc142d7e712"
+        },
+        {
+          "page": 3,
+          "role": "内容页",
+          "title": "把今天的春天挂起来",
+          "variant": "16B",
+          "file": "preview/page-03.webp",
+          "preview": "preview/page-03.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "cf16029b64dd398614e4938894a5c06bb5a2946879e8da14526323becea5770e"
+        }
+      ],
+      "source": "本项目使用 AI 图像工具制作的概念设计。毛毡角色和户外场景均为虚构。",
+      "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+      "content_sources": []
+    },
+    {
+      "id": "cafe-tasting",
+      "title": "街角咖啡店",
+      "category": "生活方式与饮品教学",
+      "status": "试饮手记页的字体与配色获正向反馈，其余为教学延展",
+      "feedback_summary": "试饮手记页的字体与配色获正向反馈，其余为教学延展。仅展示选页，未标记整套定稿。",
+      "page_count": 3,
+      "format": "WebP 设计预览",
+      "pages": [
+        {
+          "page": 1,
+          "role": "内容页",
+          "title": "试饮手记：刚烤好的面包",
+          "variant": "02C",
+          "file": "preview/page-01.webp",
+          "preview": "preview/page-01.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "a067a6680519ed6da9fc18d7f911a8a02585d9bbca3eeef32779308151df3533"
+        },
+        {
+          "page": 2,
+          "role": "内容页",
+          "title": "第一次手冲，先记住三个动作",
+          "variant": "06C",
+          "file": "preview/page-02.webp",
+          "preview": "preview/page-02.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "f883a5499cd582b664cdf9b7f3811193587d6c6b9d49c3e9ff6a83e81864cdf4"
+        },
+        {
+          "page": 3,
+          "role": "内容页",
+          "title": "一杯冰拿铁，先看三层",
+          "variant": "09C",
+          "file": "preview/page-03.webp",
+          "preview": "preview/page-03.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "9f6c3c8c083a25832f7137fb78866047b00fb786c93310fae3040ec9049acf8b"
+        }
+      ],
+      "source": "本项目使用 AI 图像工具制作的概念设计。人物与试饮笔记均为虚构，手冲和分层画面为教学示意。",
+      "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+      "content_sources": []
+    },
+    {
+      "id": "blue-porcelain",
+      "title": "一件青花瓷的诞生",
+      "category": "传统工艺",
+      "status": "修订封面与工艺讲解选页",
+      "feedback_summary": "修订封面与工艺讲解选页。仅展示选页，未标记整套定稿。",
+      "page_count": 4,
+      "format": "WebP 设计预览",
+      "pages": [
+        {
+          "page": 1,
+          "role": "封面",
+          "title": "一件青花瓷的诞生",
+          "file": "preview/page-01.webp",
+          "preview": "preview/page-01.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "9fb93e217dc5ba04a33d0f887bb9ace5a5575bcc886bf451c1a3f8d8134c2595"
+        },
+        {
+          "page": 2,
+          "role": "内容页",
+          "title": "一团泥，怎样变成碗？",
+          "file": "preview/page-02.webp",
+          "preview": "preview/page-02.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "a72a1c91211cd1257e7cdcaaa6d2ef6622bace96c5358117b1e91b1d6d1c1f6a"
+        },
+        {
+          "page": 3,
+          "role": "内容页",
+          "title": "青花的蓝，从哪来？",
+          "file": "preview/page-03.webp",
+          "preview": "preview/page-03.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "b26551e4a8053f336c11a253e5c0d4743b6fae9c8b78ef16eab1c2452afbb5af"
+        },
+        {
+          "page": 4,
+          "role": "内容页",
+          "title": "一只瓶，分三处看",
+          "variant": "09A",
+          "file": "preview/page-04.webp",
+          "preview": "preview/page-04.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "0683b106888fd39b19234b39e3cf5bd98f407aab3aae23eae9ef995ef692ed70"
+        }
+      ],
+      "source": "本项目使用 AI 图像工具制作的概念设计。拉坯以碗为例。瓷片为工序示意，瓶形观察页来自同主题的青花瓷工坊练习。",
+      "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+      "content_sources": [
+        "https://www.jdz.gov.cn/zwzx/jrcd/t1082692.shtml",
+        "https://jdz.gov.cn/zwgk/zfgb/2024n/d3q/szfwj/t958190.shtml"
+      ]
+    },
+    {
+      "id": "sloth-writing",
+      "title": "为什么总想明天再做？",
+      "category": "心理与写作",
+      "status": "叙事设计选页",
+      "feedback_summary": "叙事设计选页。仅展示选页，未标记整套定稿。",
+      "page_count": 3,
+      "format": "WebP 设计预览",
+      "pages": [
+        {
+          "page": 1,
+          "role": "封面",
+          "title": "为什么总想明天再做？",
+          "file": "preview/page-01.webp",
+          "preview": "preview/page-01.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "3e63091e6e05f1fa8e29f18bf2bad5ea726e7d19ce276f27ecd919f4aa4deae5"
+        },
+        {
+          "page": 2,
+          "role": "内容页",
+          "title": "一拖再拖的循环",
+          "file": "preview/page-02.webp",
+          "preview": "preview/page-02.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "c7a5cb107d19bb9f5aaa148ddf6d3efe0904da01b07917f088bdc2c223edfa4e"
+        },
+        {
+          "page": 3,
+          "role": "内容页",
+          "title": "先写一句，再想整篇",
+          "file": "preview/page-03.webp",
+          "preview": "preview/page-03.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "a1d98c1abe854df4e0e353f338369509812aa663478b65623ad4af50633e0a04"
+        }
+      ],
+      "source": "本项目使用 AI 图像工具制作的概念设计。虚构的写作练习，仅示意一种拖延情境。",
+      "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+      "content_sources": [
+        "https://ctl.stanford.edu/students/procrastination-whats-really-going"
+      ]
+    },
+    {
+      "id": "whale-fall",
+      "title": "鲸落之后",
+      "category": "深海科普",
+      "status": "科普图解选页",
+      "feedback_summary": "科普图解选页。仅展示选页，未标记整套定稿。",
+      "page_count": 3,
+      "format": "WebP 设计预览",
+      "pages": [
+        {
+          "page": 1,
+          "role": "封面",
+          "title": "鲸落之后",
+          "file": "preview/page-01.webp",
+          "preview": "preview/page-01.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "dc154ba7ccf72b95accff5d1befca7847d78950474f770f78d5a9cb1c5058643"
+        },
+        {
+          "page": 2,
+          "role": "内容页",
+          "title": "谁先抵达鲸落现场？",
+          "file": "preview/page-02.webp",
+          "preview": "preview/page-02.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "cb07849bf24de83d31061cebc892c32b481c56b19082b135be48c71fc192b044"
+        },
+        {
+          "page": 3,
+          "role": "内容页",
+          "title": "没有嘴，食骨蠕虫怎么吃？",
+          "file": "preview/page-03.webp",
+          "preview": "preview/page-03.webp",
+          "width": 1440,
+          "height": 810,
+          "sha256": "7c5fe2727ff4294346a9d5716da09aff0978e64c2f79e7df0a917715f65cced9"
+        }
+      ],
+      "source": "本项目使用 AI 图像工具制作的概念设计。生物图解未按实际比例绘制。结构页以雌性食骨蠕虫为例。",
+      "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+      "content_sources": [
+        "https://www.mbari.org/news/whale-falls-islands-of-abundance-and-diversity-in-the-deep-sea/",
+        "https://www.mbari.org/project/osedax-studies/"
+      ]
+    },
     {
       "id": "moon-classroom",
       "title": "月球任务课堂",

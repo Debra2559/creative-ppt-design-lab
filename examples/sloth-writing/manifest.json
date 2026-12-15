@@ -1,0 +1,46 @@
+{
+  "id": "sloth-writing",
+  "title": "为什么总想明天再做？",
+  "category": "心理与写作",
+  "status": "叙事设计选页",
+  "feedback_summary": "叙事设计选页。仅展示选页，未标记整套定稿。",
+  "page_count": 3,
+  "format": "WebP 设计预览",
+  "pages": [
+    {
+      "page": 1,
+      "role": "封面",
+      "title": "为什么总想明天再做？",
+      "file": "preview/page-01.webp",
+      "preview": "preview/page-01.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "3e63091e6e05f1fa8e29f18bf2bad5ea726e7d19ce276f27ecd919f4aa4deae5"
+    },
+    {
+      "page": 2,
+      "role": "内容页",
+      "title": "一拖再拖的循环",
+      "file": "preview/page-02.webp",
+      "preview": "preview/page-02.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "c7a5cb107d19bb9f5aaa148ddf6d3efe0904da01b07917f088bdc2c223edfa4e"
+    },
+    {
+      "page": 3,
+      "role": "内容页",
+      "title": "先写一句，再想整篇",
+      "file": "preview/page-03.webp",
+      "preview": "preview/page-03.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "a1d98c1abe854df4e0e353f338369509812aa663478b65623ad4af50633e0a04"
+    }
+  ],
+  "source": "本项目使用 AI 图像工具制作的概念设计。虚构的写作练习，仅示意一种拖延情境。",
+  "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+  "content_sources": [
+    "https://ctl.stanford.edu/students/procrastination-whats-really-going"
+  ]
+}

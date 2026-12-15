@@ -1,0 +1,47 @@
+{
+  "id": "whale-fall",
+  "title": "鲸落之后",
+  "category": "深海科普",
+  "status": "科普图解选页",
+  "feedback_summary": "科普图解选页。仅展示选页，未标记整套定稿。",
+  "page_count": 3,
+  "format": "WebP 设计预览",
+  "pages": [
+    {
+      "page": 1,
+      "role": "封面",
+      "title": "鲸落之后",
+      "file": "preview/page-01.webp",
+      "preview": "preview/page-01.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "dc154ba7ccf72b95accff5d1befca7847d78950474f770f78d5a9cb1c5058643"
+    },
+    {
+      "page": 2,
+      "role": "内容页",
+      "title": "谁先抵达鲸落现场？",
+      "file": "preview/page-02.webp",
+      "preview": "preview/page-02.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "cb07849bf24de83d31061cebc892c32b481c56b19082b135be48c71fc192b044"
+    },
+    {
+      "page": 3,
+      "role": "内容页",
+      "title": "没有嘴，食骨蠕虫怎么吃？",
+      "file": "preview/page-03.webp",
+      "preview": "preview/page-03.webp",
+      "width": 1440,
+      "height": 810,
+      "sha256": "7c5fe2727ff4294346a9d5716da09aff0978e64c2f79e7df0a917715f65cced9"
+    }
+  ],
+  "source": "本项目使用 AI 图像工具制作的概念设计。生物图解未按实际比例绘制。结构页以雌性食骨蠕虫为例。",
+  "sanitization": "仅发布逐页 WebP 预览，已移除原图元数据。",
+  "content_sources": [
+    "https://www.mbari.org/news/whale-falls-islands-of-abundance-and-diversity-in-the-deep-sea/",
+    "https://www.mbari.org/project/osedax-studies/"
+  ]
+}
